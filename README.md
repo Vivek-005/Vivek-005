@@ -25,7 +25,7 @@
 
 ###
 
-<p align="left">I'm Vivek Sharma<br><br>- 👀 I am in Web Development, Blockchain, and Games<br>- 🎓I'm currently studying Computer Science and Engineering <br>- ⚡Fueled by curiosity, driven by code.</p>
+<p align="left">I'm Vivek Sharma<br><br>- 👀 I am in Web Development, Blockchain, and Games<br>- 🎓I'm a Computer Science and Engineering Graduate <br>- ⚡Fueled by curiosity, driven by code.</p>
 
 ###
 
